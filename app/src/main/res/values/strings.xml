@@ -1,13 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?>
-<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
-    <shortcut
-        android:shortcutId="epl"
-        android:enabled="true"
-        android:shortcutShortLabel="@string/short_epl"
-        android:shortcutLongLabel="@string/long_epl">
-        <intent
-            android:action="android.intent.action.VIEW"
-            android:targetPackage="com.goalinks.app"
-            android:targetClass="com.goalinks.app.MainActivity" />
-    </shortcut>
-</shortcuts>
+<resources>
+    <string name="app_name">اختصارات الأهداف</string>
+    <string name="short_epl">الإنجليزي</string>
+    <string name="long_epl">الدوري الإنجليزي الممتاز</string>
+    <string name="short_ucl">الأبطال</string>
+    <string name="long_ucl">دوري أبطال أوروبا</string>
+</resources>
