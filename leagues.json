@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "leagues": [
+    {
+      "id": "epl",
+      "name": "الدوري الإنجليزي الممتاز",
+      "countryOrScope": "إنجلترا",
+      "officialUrl": "https://www.youtube.com/@premierleague",
+      "youtubeQuery": "Premier League official goals highlights"
+    },
+    {
+      "id": "laliga",
+      "name": "الدوري الإسباني",
+      "countryOrScope": "إسبانيا",
+      "officialUrl": "https://www.youtube.com/@LaLiga",
+      "youtubeQuery": "LaLiga official goals highlights"
+    },
+    {
+      "id": "ucl",
+      "name": "دوري أبطال أوروبا",
+      "countryOrScope": "أوروبا",
+      "officialUrl": "https://www.youtube.com/@uefa",
+      "youtubeQuery": "UEFA Champions League goals highlights"
+    }
+  ]
+}
